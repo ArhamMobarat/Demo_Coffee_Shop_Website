@@ -39,6 +39,10 @@
     --shadow-sm: 0 2px 8px rgba(44, 24, 16, 0.08);
     --shadow-md: 0 4px 16px rgba(44, 24, 16, 0.12);
     --shadow-lg: 0 8px 32px rgba(44, 24, 16, 0.16);
+
+
+    /*css Code for the moon svg */
+    --color-icon-invert: var(--color-text-primary);
 }
 
 /* Dark Theme */
@@ -53,6 +57,8 @@ body.dark-theme {
     --color-text-muted: #A89680;
     --color-border: #3D2E23;
     
+    --color-icon-invert: #FAF7F2;
+
     --shadow-sm: 0 2px 8px rgba(0, 0, 0, 0.3);
     --shadow-md: 0 4px 16px rgba(0, 0, 0, 0.4);
     --shadow-lg: 0 8px 32px rgba(0, 0, 0, 0.5);
@@ -259,6 +265,11 @@ body.dark-theme .navbar.scrolled {
     border: 1px solid var(--color-border);
     transition: all var(--transition-fast);
     margin-left: var(--spacing-sm);
+}
+
+.theme-toggle svg {
+    color: var(--color-icon-invert);
+    transition: color var(--transition-fast);
 }
 
 .theme-toggle:hover {
